@@ -1,0 +1,89 @@
+/* src/app/app.component.css */
+
+/* --- General Layout and Font --- */
+.container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 30px;
+  max-width: 1400px;
+  margin: 20px auto;
+  background-color: #f7f9fc;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #1a237e; /* Deep Indigo */
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* --- Table Styling --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+}
+
+/* Table Headers (th) */
+th {
+  background-color: #3f51b5; /* Indigo */
+  color: white;
+  padding: 14px 15px;
+  text-align: left;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  letter-spacing: 0.5px;
+}
+
+/* Table Data Cells (td) */
+td {
+  border: 1px solid #e0e0e0;
+  padding: 12px 15px;
+  text-align: left;
+  color: #333;
+  font-size: 0.95em;
+  vertical-align: top;
+}
+
+/* Alternating Row Colors */
+tr:nth-child(even) {
+  background-color: #f5f5f5; /* Lighter background for even rows */
+}
+
+/* Hover Effect */
+tr:hover {
+  background-color: #e8eaf6; /* Lightest indigo on hover */
+  cursor: default;
+}
+
+/* Styling for specific columns */
+td:first-child { /* ID column */
+    font-weight: bold;
+    width: 5%;
+}
+
+td:nth-child(4), /* Created Date */
+td:nth-child(6) { /* Target Date */
+    white-space: nowrap; /* Prevents dates from wrapping */
+    width: 10%;
+}
+
+td:nth-child(5) { /* Severity */
+    font-weight: 600;
+    width: 7%;
+}
+
+/* Style for No Data Message */
+.no-data-message {
+  text-align: center;
+  padding: 25px;
+  color: #757575;
+  font-style: italic;
+  border: 1px dashed #bdbdbd;
+  border-radius: 5px;
+  margin-top: 20px;
+  background-color: #fff;
+}

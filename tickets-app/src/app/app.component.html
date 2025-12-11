@@ -1,0 +1,36 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <table *ngIf="tickets.length > 0">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Short Description</th>
+        <th>Description</th>
+        <th>Created Date</th>
+        <th>Severity</th>
+        <th>Target Date</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let ticket of tickets">
+        <td>{{ ticket.id }}</td>
+        <td>{{ ticket.shortDescription }}</td>
+        <td>{{ ticket.description }}</td>
+        
+        <td>{{ ticket.createdDate | date: 'mediumDate' }}</td> 
+        
+        <td>{{ ticket.severity }}</td>
+        
+        <td>{{ ticket.targetDate | date: 'mediumDate' }}</td>
+        
+        <td>{{ ticket.status }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="tickets.length === 0" class="no-data-message">
+    <p>Loading tickets or no data available. Please ensure your API is running.</p>
+  </div>
+</div>
